@@ -47,6 +47,8 @@
         .dark ::-webkit-scrollbar-thumb { background: #475569; }
         .progress-bar-fill { transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
     </style>
+    <link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#0f172a">
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen pb-16">
 
@@ -927,6 +929,13 @@
             document.getElementById('month-filter').value = getCurrentMonthStr();
             renderAll();
         });
+    </script>
+    <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./service-worker.js').catch(() => {});
+    });
+  }
     </script>
 </body>
 </html>
