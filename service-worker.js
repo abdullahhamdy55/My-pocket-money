@@ -1,4 +1,4 @@
-const CACHE_NAME = 'my-pocket-money-v4';
+const CACHE_NAME = 'my-pocket-money-v5';
 const ASSETS = [
   './',
   './index.html',
